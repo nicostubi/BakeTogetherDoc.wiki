@@ -1,5 +1,16 @@
 # Tâches à affiner et décliner en issues
 
+## A attribuer
+
+- affiner la vision
+- scope, e.g. capteur thermique, laser ? (inertie du four), activités sociales pour corréler l'utilisation du four
+- pince ampermétrique, rechercher, spécifier courant par phase, proposer et faire le budget
+- bill of materiel
+    - logiciel, outils nécessaires, cloud
+    - matériel
+- LaTeX
+- Gitlab
+
 ## Daniel et Nicolas
 
 - Proposer un modèle LaTeX
