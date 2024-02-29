@@ -1,4 +1,4 @@
-# Vision BakeTogether
+# BakeTogether
 
 L'objectif est de concevoir une application dédiée à la communauté boulangère, qui fait face à d'importantes dépenses énergétiques. Cette solution leur permettrait de partager leur four avec les habitants à proximité, améliorant l'efficacité de son utilisation.
  
