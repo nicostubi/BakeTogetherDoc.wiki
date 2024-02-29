@@ -1,3 +1,5 @@
+# Vision BakeTogether
+
 L'objectif est de concevoir une application dédiée à la communauté boulangère, qui fait face à d'importantes dépenses énergétiques. Cette solution leur permettrait de partager leur four avec les habitants à proximité, améliorant l'efficacité de son utilisation.
  
 L'application calculera avec précision la consommation énergétique du four pour identifier les périodes d'inactivité. Elle pourrait également offrir un monitoring de la température, facilitant des analyses supplémentaires pour une gestion énergétique plus efficace.
