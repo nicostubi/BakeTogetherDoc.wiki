@@ -9,7 +9,7 @@
     - logiciel, outils nécessaires, cloud
     - matériel
 - LaTeX
-- Gitlab
+- setup des outils (BakeTogether projet/repo public pour tout avoir au même endroit avec ce wiki, qui est public ?)
 
 ## Daniel et Nicolas
 
