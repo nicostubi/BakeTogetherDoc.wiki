@@ -1,5 +1,7 @@
 # Tâches à affiner et décliner en issues
 
+**Lien cahier des charges** : [Cahier des charges OverLeaf](https://www.overleaf.com/7254898289kqrqwrpzsswt#8ebea0)
+
 ## A attribuer
 
 - affiner la vision
