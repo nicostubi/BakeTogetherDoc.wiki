@@ -2,9 +2,7 @@
 
 **Lien cahier des charges** : [Cahier des charges OverLeaf](https://www.overleaf.com/7254898289kqrqwrpzsswt#8ebea0)
 
-:::warning
-:warning: test
-:::
+:warning: les tâches se trouvent maintenant dans le [Team Board](https://github.com/users/nicostubi/projects/3/views/1)
 
 ## A attribuer
 
